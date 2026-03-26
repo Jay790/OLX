@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="8" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-18T15:27:16 IST" name="Suite" finished-at="2026-03-18T15:33:15 IST" duration-ms="358861">
+    <groups>
+    </groups>
+    <test started-at="2026-03-18T15:27:16 IST" name="Test" finished-at="2026-03-18T15:33:15 IST" duration-ms="358861">
+      <class name="tests.SearchproductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:27:16 IST" name="setup" finished-at="2026-03-18T15:27:24 IST" duration-ms="7463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initiate()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:27:24 IST" name="initiate" finished-at="2026-03-18T15:27:24 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiate -->
+        <test-method signature="VerifySearch()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:27:24 IST" name="VerifySearch" finished-at="2026-03-18T15:27:54 IST" duration-ms="30578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifySearch -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:27:55 IST" name="teardown" finished-at="2026-03-18T15:27:56 IST" duration-ms="906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:27:56 IST" name="setup" finished-at="2026-03-18T15:28:01 IST" duration-ms="5055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initiate()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:28:01 IST" name="initiate" finished-at="2026-03-18T15:28:01 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiate -->
+        <test-method signature="verifyInvalidSearch()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:28:01 IST" name="verifyInvalidSearch" finished-at="2026-03-18T15:28:51 IST" duration-ms="50168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidSearch -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.SearchproductTest@28cda624]" started-at="2026-03-18T15:28:51 IST" name="teardown" finished-at="2026-03-18T15:28:51 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.SearchproductTest -->
+      <class name="tests.HomePagesTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.HomePagesTest@7068e664]" started-at="2026-03-18T15:30:08 IST" name="setup" finished-at="2026-03-18T15:30:12 IST" duration-ms="4438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initialize()[pri:0, instance:tests.HomePagesTest@7068e664]" started-at="2026-03-18T15:30:12 IST" name="initialize" finished-at="2026-03-18T15:30:12 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method signature="verifyhomepage()[pri:0, instance:tests.HomePagesTest@7068e664]" started-at="2026-03-18T15:30:12 IST" name="verifyhomepage" finished-at="2026-03-18T15:30:12 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyhomepage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.HomePagesTest@7068e664]" started-at="2026-03-18T15:30:12 IST" name="teardown" finished-at="2026-03-18T15:30:12 IST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.HomePagesTest -->
+      <class name="tests.FilterProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:28:51 IST" name="setup" finished-at="2026-03-18T15:28:54 IST" duration-ms="2418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initiate()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:28:54 IST" name="initiate" finished-at="2026-03-18T15:28:54 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiate -->
+        <test-method signature="pricefilter()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:28:54 IST" name="pricefilter" finished-at="2026-03-18T15:29:18 IST" duration-ms="24793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pricefilter -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:29:19 IST" name="teardown" finished-at="2026-03-18T15:29:29 IST" duration-ms="10682" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:29:29 IST" name="setup" finished-at="2026-03-18T15:29:32 IST" duration-ms="2567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initiate()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:29:32 IST" name="initiate" finished-at="2026-03-18T15:29:32 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiate -->
+        <test-method signature="validateLocationFilter()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:29:32 IST" name="validateLocationFilter" finished-at="2026-03-18T15:30:00 IST" duration-ms="28662" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of all [] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: /var/folders/cj/9rl1lrxx5v7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53127}, goog:processID: 70718, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53127/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 27f7968ab3119476bc2ad534896105e2]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of all [] (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: /var/folders/cj/9rl1lrxx5v7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53127}, goog:processID: 70718, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53127/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 27f7968ab3119476bc2ad534896105e2
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at utils.WaitUtils.waitForElementsVisible(WaitUtils.java:38)
+at pages.FilterCheck.searchCity(FilterCheck.java:61)
+at tests.FilterProductTest.validateLocationFilter(FilterProductTest.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateLocationFilter -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.FilterProductTest@1a5a4e19]" started-at="2026-03-18T15:30:01 IST" name="teardown" finished-at="2026-03-18T15:30:08 IST" duration-ms="6977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.FilterProductTest -->
+      <class name="tests.InfiniteScrollTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.InfiniteScrollTest@60db1c0e]" started-at="2026-03-18T15:30:12 IST" name="setup" finished-at="2026-03-18T15:30:17 IST" duration-ms="4585" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initiate()[pri:0, instance:tests.InfiniteScrollTest@60db1c0e]" started-at="2026-03-18T15:30:17 IST" name="initiate" finished-at="2026-03-18T15:30:17 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiate -->
+        <test-method signature="infinitescroll()[pri:0, instance:tests.InfiniteScrollTest@60db1c0e]" started-at="2026-03-18T15:30:17 IST" name="infinitescroll" finished-at="2026-03-18T15:31:06 IST" duration-ms="49476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- infinitescroll -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.InfiniteScrollTest@60db1c0e]" started-at="2026-03-18T15:31:07 IST" name="teardown" finished-at="2026-03-18T15:31:07 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.InfiniteScrollTest -->
+      <class name="tests.EmptyTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EmptyTest@3e78b6a5]" started-at="2026-03-18T15:31:07 IST" name="setup" finished-at="2026-03-18T15:31:10 IST" duration-ms="3722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initialize()[pri:0, instance:tests.EmptyTest@3e78b6a5]" started-at="2026-03-18T15:31:10 IST" name="initialize" finished-at="2026-03-18T15:31:11 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method signature="verifyEmptySearch()[pri:0, instance:tests.EmptyTest@3e78b6a5]" started-at="2026-03-18T15:31:11 IST" name="verifyEmptySearch" finished-at="2026-03-18T15:31:13 IST" duration-ms="2326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptySearch -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.EmptyTest@3e78b6a5]" started-at="2026-03-18T15:31:13 IST" name="teardown" finished-at="2026-03-18T15:31:13 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.EmptyTest -->
+      <class name="tests.ProductdetailsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:13 IST" name="setup" finished-at="2026-03-18T15:31:15 IST" duration-ms="1931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initilization()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:15 IST" name="initilization" finished-at="2026-03-18T15:31:15 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initilization -->
+        <test-method signature="TakeScreenShotProductDetailPage()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:15 IST" name="TakeScreenShotProductDetailPage" finished-at="2026-03-18T15:31:48 IST" duration-ms="32785" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h1[@data-aut-id='itemTitle']' (tried for 20 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //h1[@data-aut-id='itemTitle']' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at utils.WaitUtils.waitForElementVisible(WaitUtils.java:28)
+at pages.Productdetails.takeScreenshot(Productdetails.java:52)
+at tests.ProductdetailsTest.TakeScreenShotProductDetailPage(ProductdetailsTest.java:52)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//h1[@data-aut-id='itemTitle']"}
+  (Session info: chrome=146.0.7680.80)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.38.0', revision: '6b412e825c*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d5da78558cefec9ac1c009a5412e792a, findElement {value=//h1[@data-aut-id='itemTitle'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.80 (f08938029c88..., userDataDir: /var/folders/cj/9rl1lrxx5v7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53655}, goog:processID: 71266, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53655/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d5da78558cefec9ac1c009a5412e792a
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy14.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:308)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:294)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:291)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 29 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TakeScreenShotProductDetailPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:48 IST" name="teardown" finished-at="2026-03-18T15:31:51 IST" duration-ms="2769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:51 IST" name="setup" finished-at="2026-03-18T15:31:53 IST" duration-ms="2629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initilization()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:53 IST" name="initilization" finished-at="2026-03-18T15:31:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initilization -->
+        <test-method signature="validateOpenProductPage()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:31:53 IST" name="validateOpenProductPage" finished-at="2026-03-18T15:32:26 IST" duration-ms="32806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateOpenProductPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:32:27 IST" name="teardown" finished-at="2026-03-18T15:32:27 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:32:27 IST" name="setup" finished-at="2026-03-18T15:32:31 IST" duration-ms="3809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initilization()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:32:31 IST" name="initilization" finished-at="2026-03-18T15:32:31 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initilization -->
+        <test-method signature="validateProductDetails()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:32:31 IST" name="validateProductDetails" finished-at="2026-03-18T15:33:15 IST" duration-ms="43603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateProductDetails -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.ProductdetailsTest@769a1df5]" started-at="2026-03-18T15:33:15 IST" name="teardown" finished-at="2026-03-18T15:33:15 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.ProductdetailsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
